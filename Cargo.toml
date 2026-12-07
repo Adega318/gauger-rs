@@ -19,7 +19,7 @@ tokio = { version = "1.54.1", features = [
   "sync",
   "time",
 ] }
-bollard = "0.21.1"
+bollard = "0.22.0"
 thiserror = "2.0.21"
 futures-util = "0.3.34"
 ratatui = "0.30.2"
